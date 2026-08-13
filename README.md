@@ -9,8 +9,10 @@
 > the upstream resource pack.
 >
 > Based on upstream `master` commit `eda331b`, with the AstrBot migration from
-> `ZhiheZier/astrbot_plugin_maimaidx`. Upstream authorship and the MIT license
-> are preserved; AstrBot integration is maintained by XiaoLan9999.
+> `ZhiheZier/astrbot_plugin_maimaidx`. The upstream NoneBot code remains under
+> its MIT license. The AstrBot branch includes AGPL-3.0 migration code and is
+> distributed under AGPL-3.0; see `LICENSE-ASTRBOT-AGPL-3.0`. AstrBot-specific
+> integration is maintained by XiaoLan9999.
 
 <div align='center'>
 <a><img src='https://raw.githubusercontent.com/Yuri-YuzuChaN/nonebot-plugin-maimaidx/master/favicon.png' width='200px' height='200px' akt='maimaidx'></a>

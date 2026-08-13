@@ -1,3 +1,17 @@
+> **AstrBot branch**: `master` tracks the upstream NoneBot project. The
+> `astrbot` branch is installable directly by AstrBot and uses AstrBot-native
+> commands, configuration, permissions and message components.
+>
+> Install: `git clone -b astrbot https://github.com/XiaoLan9999/nonebot-plugin-maimaidx.git data/plugins/astrbot_plugin_maimaidx`
+>
+> Runtime data and the prober token belong in AstrBot's plugin configuration
+> and `plugin_data`, not in this repository. Large static resources still use
+> the upstream resource pack.
+>
+> Based on upstream `master` commit `eda331b`, with the AstrBot migration from
+> `ZhiheZier/astrbot_plugin_maimaidx`. Upstream authorship and the MIT license
+> are preserved; AstrBot integration is maintained by XiaoLan9999.
+
 <div align='center'>
 <a><img src='https://raw.githubusercontent.com/Yuri-YuzuChaN/nonebot-plugin-maimaidx/master/favicon.png' width='200px' height='200px' akt='maimaidx'></a>
 

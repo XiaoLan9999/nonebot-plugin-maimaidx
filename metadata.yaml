@@ -1,0 +1,7 @@
+name: astrbot_plugin_maimaidx
+display_name: maimaiDX (AstrBot)
+desc: maimaiDX 查分、曲目、别名、猜歌、机厅和表格功能的 AstrBot 原生适配
+version: v1.2.0
+author: XiaoLan9999 / ZhiheZier / Yuri-YuzuChaN
+repo: https://github.com/XiaoLan9999/nonebot-plugin-maimaidx/tree/astrbot
+astrbot_version: ">=4.9.2"

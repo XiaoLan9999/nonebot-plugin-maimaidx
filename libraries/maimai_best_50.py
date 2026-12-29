@@ -11,6 +11,7 @@ from .maimaidx_api_data import maiApi
 from .maimaidx_error import *
 from .maimaidx_model import ChartInfo, PlayInfoDefault, PlayInfoDev, UserInfo
 from .maimaidx_music import mai
+from .plate import resolve_plate_path
 
 
 class ScoreBaseImage:
@@ -255,10 +256,9 @@ class DrawBest(ScoreBaseImage):
         rating = Image.open(maimaidir / 'UI_CMN_Shougou_Rainbow.png').resize((270, 27))
 
         self._im.alpha_composite(logo, (14, 60))
-        if self.plate:
-            plate = Image.open(platedir / f'{self.plate}.png').resize((800, 130))
-        else:
-            plate = Image.open(maimaidir / 'UI_Plate_300501.png').resize((800, 130))
+        plate_path = resolve_plate_path(self.plate, platedir, maimaidir / 'UI_Plate_300501.png')
+        with Image.open(plate_path) as plate_image:
+            plate = plate_image.convert('RGBA').resize((800, 130))
         self._im.alpha_composite(plate, (300, 60))
         icon = Image.open(maimaidir / 'UI_Icon_309503.png').resize((120, 120))
         self._im.alpha_composite(icon, (305, 65))
